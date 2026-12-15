@@ -30,14 +30,10 @@
 <body>
     <h2>Picrew Library</h2>
     <div class="gallery" id="gallery">
-        <script type="module">
-            import data from './map.json';
-            
+        <script async>
             var element = document.getElementById("gallery");
 
-            console.log(data);
-
-            /*try {
+            try {
                 const response = fetch("./map.json");
                 if (!response.ok) {
                     throw new Error(`Response status: ${response.status}`);
@@ -55,7 +51,7 @@
                 
               } catch (error) {
                 console.error(error.message);
-              }*/
+              }
             
         </script>
 
