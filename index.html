@@ -34,7 +34,7 @@
             var element = document.getElementById("gallery");
 
             try {
-                const response = async fetch("./map.json");
+                const response = async fetch("https://bran-ver.github.io/Picrew-Library/map.json");
                 if (!response.ok) {
                     throw new Error(`Response status: ${response.status}`);
                 }
