@@ -29,7 +29,23 @@
     
 <body>
     <h2>Picrew Library</h2>
-    <div class="gallery">
+    <div class="gallery" id="gallery">
+        <script>
+            getJSON('map.json', (err, data) => {
+                if (err != null) {
+                    return false;
+                } else {
+                    data.forEach(obj => {
+                        const element = document.getElementById("gallery");
+                        var a = document.createElement('a');
+                        a.href = obj.id;
+                    });
+                }
+            });
+        </script>
+
+
+        
         <div class="image_box" ><a href=https://www.google.com><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2vs2Yi0pObR24br0K1Aj6MieJM1-lWOd7X9opMhIwf9yi9ie8"></a></div>
         <div class="image_box" ><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2vs2Yi0pObR24br0K1Aj6MieJM1-lWOd7X9opMhIwf9yi9ie8"></div>
         <div class="image_box" ><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2vs2Yi0pObR24br0K1Aj6MieJM1-lWOd7X9opMhIwf9yi9ie8"></div>
