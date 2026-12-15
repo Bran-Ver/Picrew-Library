@@ -31,9 +31,13 @@
     <h2>Picrew Library</h2>
     <div class="gallery" id="gallery">
         <script>
+            import data from './map.json' assert {type:'json'};
+            
             var element = document.getElementById("gallery");
 
-            try {
+            console.log(data);
+
+            /*try {
                 const response = fetch("./map.json");
                 if (!response.ok) {
                     throw new Error(`Response status: ${response.status}`);
@@ -51,7 +55,8 @@
                 
               } catch (error) {
                 console.error(error.message);
-              }
+              }*/
+            
         </script>
 
 
