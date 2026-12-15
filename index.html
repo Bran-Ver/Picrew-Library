@@ -33,16 +33,15 @@
         <script async>
             var element = document.getElementById("gallery");
 
-            function logResults(json) {
-                console.log(json)
+            function reqListener () {
+                var obj = JSON.parse(this.responseText);
+                console.log(obj);
             }
             
-            $.ajax({
-                url: "https://bran-ver.github.io/Picrew-Library/map.json",
-                dataType: "json"
-            }).done(function(result){
-                console.log(result);
-            });
+            var oReq = new XMLHttpRequest();
+            oReq.addEventListener("load", reqListener);
+            oReq.open("GET", "map.json");
+            oReq.send();
             
             /*try {
                 const response = async fetch("https://bran-ver.github.io/Picrew-Library/map.json");
