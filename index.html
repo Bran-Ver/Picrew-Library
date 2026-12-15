@@ -34,7 +34,7 @@
             var element = document.getElementById("gallery");
 
             try {
-                const response = fetch("map.json");
+                const response = fetch("./map.json");
                 if (!response.ok) {
                     throw new Error(`Response status: ${response.status}`);
                 }
