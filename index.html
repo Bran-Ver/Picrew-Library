@@ -33,7 +33,18 @@
         <script async>
             var element = document.getElementById("gallery");
 
-            try {
+            function logResults(json) {
+                console.log(json)
+            }
+            
+            $.ajax({
+                url: "https://bran-ver.github.io/Picrew-Library/map.json",
+                dataType: "json"
+            }).done(function(result){
+                console.log(result);
+            });
+            
+            /*try {
                 const response = async fetch("https://bran-ver.github.io/Picrew-Library/map.json");
                 if (!response.ok) {
                     throw new Error(`Response status: ${response.status}`);
@@ -51,7 +62,7 @@
                 
               } catch (error) {
                 console.error(error.message);
-              }
+              }*/
             
         </script>
 
