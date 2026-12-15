@@ -31,12 +31,12 @@
     <h2>Picrew Library</h2>
     <div class="gallery" id="gallery">
         <script>
+            var element = document.getElementById("gallery");
             getJSON('map.json', (err, data) => {
                 if (err != null) {
                     return false;
                 } else {
                     data.forEach(obj => {
-                        const element = document.getElementById("gallery");
                         var a = document.createElement('a');
                         a.href = obj.link;
                         a.title = obj.name;
