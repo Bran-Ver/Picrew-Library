@@ -40,6 +40,11 @@
                         var a = document.createElement('a');
                         a.href = obj.link;
                         a.innerText = obj.title;
+
+                        var img = new Image();
+                        img.src = obj.title;
+                        a.appendChild(img);
+                        
                         gallery.appendChild(a);
                         console.log(a);
                 });
