@@ -31,11 +31,15 @@
     <h2>Picrew Library</h2>
     <div class="gallery" id="gallery">
         <script async>
-            var element = document.getElementById("gallery");
+            var gallery = document.getElementById("gallery");
 
             function reqListener () {
                 var obj = JSON.parse(this.responseText);
                 console.log(obj);
+                var a = document.createElement('a');
+                a.href = obj.link;
+                a.title = obj.name;
+                gallery.appendChild(a);
             }
             
             var oReq = new XMLHttpRequest();
