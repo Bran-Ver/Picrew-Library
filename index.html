@@ -39,7 +39,7 @@
                 result.forEach(obj => {
                         var a = document.createElement('a');
                         a.href = obj.link;
-                        a.title = obj.name;
+                        a.innerText = obj.title;
                         gallery.appendChild(a);
                         console.log(a);
                 });
