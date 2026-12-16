@@ -41,10 +41,10 @@
                 result.forEach(obj => {
                         var a = document.createElement('a');
                         a.href = obj.link;
-                        a.innerText = obj.title;
 
                         var img = new Image();
                         img.src = obj.title + ".png";
+                        a.title = obj.title;
                         img.setAttribute("class", "image_box");
                         a.appendChild(img);
                         
@@ -59,16 +59,6 @@
             oReq.send();
         
         </script>
-
-
-        
-        <div class="image_box" ><a href=https://www.google.com><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2vs2Yi0pObR24br0K1Aj6MieJM1-lWOd7X9opMhIwf9yi9ie8"></a></div>
-        <div class="image_box" ><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2vs2Yi0pObR24br0K1Aj6MieJM1-lWOd7X9opMhIwf9yi9ie8"></div>
-        <div class="image_box" ><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2vs2Yi0pObR24br0K1Aj6MieJM1-lWOd7X9opMhIwf9yi9ie8"></div>
-        <div class="image_box" ><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2vs2Yi0pObR24br0K1Aj6MieJM1-lWOd7X9opMhIwf9yi9ie8"></div>
-        <div class="image_box" ><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2vs2Yi0pObR24br0K1Aj6MieJM1-lWOd7X9opMhIwf9yi9ie8"></div>
-        <div class="image_box" ><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2vs2Yi0pObR24br0K1Aj6MieJM1-lWOd7X9opMhIwf9yi9ie8"></div>
     </div>
-
 </body>
 </html>
