@@ -34,12 +34,14 @@
             var gallery = document.getElementById("gallery");
 
             function reqListener () {
-                var obj = JSON.parse(this.responseText);
-                console.log(obj);
-                var a = document.createElement('a');
-                a.href = obj.link;
-                a.title = obj.name;
-                gallery.appendChild(a);
+                var result = JSON.parse(this.responseText);
+                console.log(result);
+                result.forEach(obj => {
+                        var a = document.createElement('a');
+                        a.href = obj.link;
+                        a.title = obj.name;
+                        element.appendChild(a);
+                });
             }
             
             var oReq = new XMLHttpRequest();
