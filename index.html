@@ -39,6 +39,7 @@
                 var result = JSON.parse(this.responseText);
                 console.log(result);
                 sorted = [...result].sort((a, b) => Number(a.id) - Number(b.id));
+                console.log(sorted);
                 sorted.forEach(obj => {
                         var a = document.createElement('a');
                         a.href = obj.link;
