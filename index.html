@@ -38,7 +38,7 @@
             function reqListener () {
                 var result = JSON.parse(this.responseText);
                 console.log(result);
-                sorted = result.sort((a, b) => { if (a.rating < b.rating) { return -1 } ) });
+                sorted = result.sort((a, b) => { if (a.rating < b.rating) { return -1 } }0);
                 console.log(sorted);
                 sorted.forEach(obj => {
                         var a = document.createElement('a');
